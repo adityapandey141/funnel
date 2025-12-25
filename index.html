@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novessa Digital | Professional Pinterest Marketing Funnels</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-dark': '#1F2937', // Deep charcoal
+                        'brand-primary': '#BE123C', // Pinterest-esque berry
+                        'brand-cream': '#FFF7ED', // Soft background
+                        'brand-accent': '#991B1B', // Darker red for hover
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom Animation Classes for Scroll Reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Smooth accordion transition */
+        .accordion-content {
+            transition: max-height 0.3s ease-in-out;
+            max-height: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-dark font-sans leading-relaxed">
+
+    <nav class="w-full py-6 px-6 md:px-12 lg:px-20 flex justify-between items-center max-w-7xl mx-auto reveal">
+        <div class="text-2xl font-bold tracking-tight">
+            <span class="text-brand-primary">NOVESSA</span> DIGITAL
+        </div>
+        <div>
+            <a href="#pricing" class="bg-brand-primary hover:bg-brand-accent text-white px-6 py-3 rounded-md font-semibold transition-colors duration-300 shadow-md hover:shadow-lg">
+                View Packages
+            </a>
+        </div>
+    </nav>
+
+    <section class="relative pt-16 pb-24 md:pt-24 md:pb-32 px-6 md:px-12 lg:px-20 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8 reveal">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+                    Turn Your Pins Into A <span class="text-brand-primary relative">Profit Engine<span class="absolute bottom-0 left-0 w-full h-2 bg-brand-primary/20 -z-10"></span></span>.
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-xl">
+                    Stop treating Pinterest like social media. It’s a visual search engine. We build professional 3-tier marketing funnels designed to scale visibility, drive traffic, and automate revenue for lifestyle brands.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#pricing" class="flex justify-center items-center bg-brand-primary hover:bg-brand-accent text-white px-8 py-4 rounded-md font-bold text-lg transition-all shadow-lg hover:-translate-y-1">
+                        Explore Funnel Packages
+                    </a>
+                    <a href="#" class="flex justify-center items-center bg-white border-2 border-gray-200 hover:border-brand-primary text-brand-dark px-8 py-4 rounded-md font-bold text-lg transition-all hover:-translate-y-1">
+                        Book a Free Strategy Call
+                    </a>
+                </div>
+            </div>
+            <div class="relative hidden lg:block h-[600px] bg-brand-cream rounded-tr-[100px] rounded-bl-[100px] overflow-hidden shadow-2xl reveal lg:delay-200">
+                 <div class="absolute inset-0 bg-gradient-to-tr from-brand-cream to-white p-8 flex flex-col gap-4 opacity-80">
+                     <div class="w-full h-64 bg-gray-200 rounded-xl animate-pulse"></div>
+                     <div class="flex gap-4">
+                        <div class="w-1/2 h-64 bg-gray-200 rounded-xl animate-pulse"></div>
+                        <div class="w-1/2 h-64 bg-gray-200 rounded-xl animate-pulse"></div>
+                     </div>
+                     <div class="absolute bottom-10 left-10 bg-white p-6 rounded-lg shadow-xl">
+                        <p class="font-bold text-brand-primary text-2xl">+450%</p>
+                        <p class="text-sm text-gray-500">Organic Traffic Growth</p>
+                     </div>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-brand-cream py-20 px-6 md:px-12 lg:px-20">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">More Than Just Pretty Pins</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">If you aren't optimizing for search intent, you're invisible. We bridge the gap between aesthetics and analytics.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border-b-4 border-brand-primary reveal">
+                    <div class="w-16 h-16 bg-brand-primary/10 flex items-center justify-center rounded-xl mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-brand-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Stop Scrollers</h3>
+                    <p class="text-gray-600">High-quality, custom pin designs that interrupt patterns and demand clicks, perfectly aligned with your brand identity.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border-b-4 border-brand-primary reveal md:delay-150">
+                    <div class="w-16 h-16 bg-brand-primary/10 flex items-center justify-center rounded-xl mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-brand-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Master Search</h3>
+                    <p class="text-gray-600">Data-backed keyword and trend research ensures your content appears exactly when your ideal customer is looking for it.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border-b-4 border-brand-primary reveal md:delay-300">
+                    <div class="w-16 h-16 bg-brand-primary/10 flex items-center justify-center rounded-xl mb-6">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-brand-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Automate Sales</h3>
+                    <p class="text-gray-600">We don't just send traffic. We build the landing pages and email sequences that turn visitors into paying customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 px-6 md:px-12 lg:px-20 max-w-7xl mx-auto relative">
+        <div class="text-center mb-20 reveal">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Choose Your Growth Engine</h2>
+            <p class="text-xl text-gray-600 max-w-2xl mx-auto">Transparent pricing designed to meet you where you are, from establishing presence to scaling revenue.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-8 relative z-10">
+            <div class="bg-white rounded-3xl shadow-lg border border-gray-200 p-8 flex flex-col hover:-translate-y-2 transition-all duration-300 reveal">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold text-brand-dark">Tier 1: Launch Funnel</h3>
+                    <p class="text-gray-500 mt-2 h-12">Best for new brands wanting to establish Pinterest presence.</p>
+                </div>
+                <div class="mb-8">
+                    <span class="text-5xl font-extrabold">$399</span><span class="text-gray-500">/month</span>
+                </div>
+                <div class="flex-grow">
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Pinterest setup/audit</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Monthly keyword & trend research</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> 15–20 optimized pins/month</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> SEO-optimized titles & descriptions</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Board optimization</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Basic monthly analytics</li>
+                        <li class="flex items-center text-gray-400 line-through"><span class="mr-2">×</span> Landing Page Creation</li>
+                        <li class="flex items-center text-gray-400 line-through"><span class="mr-2">×</span> Tailwind Scheduling</li>
+                    </ul>
+                </div>
+                <a href="#" class="block w-full text-center bg-white border-2 border-brand-dark hover:bg-brand-dark hover:text-white text-brand-dark font-bold py-4 rounded-xl transition-colors">
+                    Get Started: Launch
+                </a>
+            </div>
+
+            <div class="bg-brand-primary rounded-3xl shadow-2xl border-2 border-brand-primary p-8 flex flex-col transform lg:-translate-y-6 relative hover:-translate-y-8 transition-all duration-300 reveal lg:delay-150">
+                <div class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-brand-accent text-white px-6 py-2 rounded-full font-bold text-sm uppercase tracking-wider">
+                    Most Popular
+                </div>
+                <div class="mb-8 text-white">
+                    <h3 class="text-2xl font-bold">Tier 2: Growth Funnel</h3>
+                    <p class="text-brand-cream mt-2 h-12 opacity-90">Best for turning visibility into traffic & engagement.</p>
+                </div>
+                <div class="mb-8 text-white">
+                    <span class="text-5xl font-extrabold">$599</span><span class="text-brand-cream opacity-80">/month</span>
+                </div>
+                <div class="flex-grow text-white">
+                    <p class="font-semibold mb-4 text-brand-cream">Includes Launch Funnel, plus:</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start"><span class="text-brand-cream mr-2">✓</span> 30–35 custom pins/month (Mix format)</li>
+                        <li class="flex items-start"><span class="text-brand-cream mr-2">✓</span> Tailwind scheduling setup</li>
+                        <li class="flex items-start"><span class="text-brand-cream mr-2">✓</span> A/B testing of pin creatives</li>
+                        <li class="flex items-start bg-brand-accent/30 p-2 rounded"><span class="text-brand-cream mr-2">✓</span> 1 Custom Landing Page (Elementor)</li>
+                        <li class="flex items-start"><span class="text-brand-cream mr-2">✓</span> Basic email opt-in setup</li>
+                        <li class="flex items-start"><span class="text-brand-cream mr-2">✓</span> Bi-weekly performance reports</li>
+                    </ul>
+                </div>
+                <a href="#" class="block w-full text-center bg-white text-brand-primary font-bold py-4 rounded-xl transition-colors shadow-md hover:shadow-xl">
+                    Get Started: Growth
+                </a>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-lg border border-gray-200 p-8 flex flex-col hover:-translate-y-2 transition-all duration-300 reveal lg:delay-300">
+                <div class="mb-8">
+                    <h3 class="text-2xl font-bold text-brand-dark">Tier 3: Thrive Funnel</h3>
+                    <p class="text-gray-500 mt-2 h-12">Best for established brands focused on conversions & scaling.</p>
+                </div>
+                <div class="mb-8">
+                    <span class="text-5xl font-extrabold">$899</span><span class="text-gray-500">/month</span>
+                </div>
+                <div class="flex-grow">
+                    <p class="font-semibold mb-4 text-gray-600">Includes Growth Funnel, plus:</p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start bg-brand-cream p-2 rounded"><span class="text-brand-primary mr-2 font-bold">✓</span> Pinterest Ads setup & management</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Advanced conversion tracking (Tag)</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> 2 optimized landing pages (A/B tested)</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Lead magnet creation (Ebook/Checklist)</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Automated email sequence (3–5 emails)</li>
+                        <li class="flex items-start"><span class="text-brand-primary mr-2">✓</span> Advanced ROI dashboard</li>
+                    </ul>
+                </div>
+                <a href="#" class="block w-full text-center bg-white border-2 border-brand-dark hover:bg-brand-dark hover:text-white text-brand-dark font-bold py-4 rounded-xl transition-colors">
+                    Get Started: Thrive
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 md:px-12 lg:px-20 max-w-7xl mx-auto bg-gray-50 rounded-3xl my-20">
+        <div class="text-center mb-12 reveal">
+            <h2 class="text-3xl font-bold mb-4">Detailed Feature Breakdown</h2>
+        </div>
+        <div class="overflow-x-auto reveal">
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr>
+                        <th class="p-4 bg-gray-100 text-lg font-bold sticky left-0 z-10">Features</th>
+                        <th class="p-4 text-center text-lg font-bold">Launch ($399)</th>
+                        <th class="p-4 text-center text-lg font-bold bg-brand-primary/10 text-brand-primary">Growth ($599)</th>
+                        <th class="p-4 text-center text-lg font-bold">Thrive ($899)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b border-gray-200"><td class="p-4 font-semibold sticky left-0 bg-gray-50" colspan="4">Strategy & Content</td></tr>
+                    <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Pinterest Setup/Audit</td>
+                        <td class="p-4 text-center text-brand-primary">✅</td>
+                        <td class="p-4 text-center text-brand-primary bg-brand-primary/5">✅</td>
+                        <td class="p-4 text-center text-brand-primary">✅</td>
+                    </tr>
+                     <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Total Pins/month</td>
+                        <td class="p-4 text-center font-bold">20</td>
+                        <td class="p-4 text-center font-bold bg-brand-primary/5">35</td>
+                        <td class="p-4 text-center font-bold">50+</td>
+                    </tr>
+                    <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Tailwind Scheduling</td>
+                        <td class="p-4 text-center text-gray-300">–</td>
+                        <td class="p-4 text-center text-brand-primary bg-brand-primary/5">✅</td>
+                        <td class="p-4 text-center text-brand-primary">✅</td>
+                    </tr>
+                    <tr class="border-b border-gray-200"><td class="p-4 font-semibold sticky left-0 bg-gray-50" colspan="4">Funnel & Automation</td></tr>
+                    <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Custom Landing Pages</td>
+                        <td class="p-4 text-center text-gray-300">–</td>
+                        <td class="p-4 text-center font-bold bg-brand-primary/5">1</td>
+                        <td class="p-4 text-center font-bold">2 (A/B tested)</td>
+                    </tr>
+                    <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Email Opt-in Funnel</td>
+                        <td class="p-4 text-center text-gray-300">–</td>
+                        <td class="p-4 text-center text-brand-primary bg-brand-primary/5">✅</td>
+                        <td class="p-4 text-center text-brand-primary">✅</td>
+                    </tr>
+                    <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Lead Magnet Creation</td>
+                        <td class="p-4 text-center text-gray-300">–</td>
+                        <td class="p-4 text-center text-gray-300 bg-brand-primary/5">–</td>
+                        <td class="p-4 text-center text-brand-primary font-bold">✅ (Ebook/Checklist)</td>
+                    </tr>
+                    <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Pinterest Ads Management</td>
+                        <td class="p-4 text-center text-gray-300">–</td>
+                        <td class="p-4 text-center text-gray-300 bg-brand-primary/5">–</td>
+                        <td class="p-4 text-center text-brand-primary font-bold">✅</td>
+                    </tr>
+                     <tr class="border-b border-gray-200"><td class="p-4 font-semibold sticky left-0 bg-gray-50" colspan="4">Reporting & Support</td></tr>
+                     <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Reporting</td>
+                        <td class="p-4 text-center">Basic Monthly</td>
+                        <td class="p-4 text-center bg-brand-primary/5">Bi-weekly</td>
+                        <td class="p-4 text-center font-bold text-brand-primary">Advanced ROI Dashboard</td>
+                    </tr>
+                     <tr class="border-b border-gray-200 bg-white">
+                        <td class="p-4 sticky left-0 bg-white">Strategy Call</td>
+                        <td class="p-4 text-center">30 min</td>
+                        <td class="p-4 text-center bg-brand-primary/5">30 min</td>
+                        <td class="p-4 text-center font-bold">45 min (Weekly)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <section class="py-20 px-6 md:px-12 lg:px-20 max-w-4xl mx-auto">
+         <div class="text-center mb-16 reveal">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
+        </div>
+        <div class="space-y-4 reveal">
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 text-lg font-semibold flex justify-between items-center bg-white hover:bg-gray-50 transition-colors">
+                    How long does it take to see results on Pinterest?
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content bg-gray-50">
+                    <div class="p-6 text-gray-600 border-t border-gray-100">
+                        Pinterest is a long-term search engine strategy, not a quick-fix social feed. Typically, clients begin seeing significant traction in impressions around month 3, with substantial traffic and conversion growth ramping up between months 4–6 as your content gets indexed.
+                    </div>
+                </div>
+            </div>
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 text-lg font-semibold flex justify-between items-center bg-white hover:bg-gray-50 transition-colors">
+                    Do I need to provide the images for the pins?
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content bg-gray-50">
+                    <div class="p-6 text-gray-600 border-t border-gray-100">
+                        Ideally, yes. High-quality brand photography performs best. However, we can supplement with high-end stock imagery aligned with your brand aesthetic if needed. We handle all the graphic design, text overlays, and optimization.
+                    </div>
+                </div>
+            </div>
+            <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 text-lg font-semibold flex justify-between items-center bg-white hover:bg-gray-50 transition-colors">
+                    Can I upgrade my package later?
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content bg-gray-50">
+                    <div class="p-6 text-gray-600 border-t border-gray-100">
+                        Absolutely. Many clients start with the Launch or Growth funnel to build their foundation and upgrade to the Thrive funnel once they are ready to invest in paid ads and advanced automation scaling.
+                    </div>
+                </div>
+            </div>
+             <div class="border border-gray-200 rounded-lg overflow-hidden">
+                <button class="accordion-header w-full text-left p-6 text-lg font-semibold flex justify-between items-center bg-white hover:bg-gray-50 transition-colors">
+                    Is ad spend included in the Tier 3 price?
+                    <svg class="w-6 h-6 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content bg-gray-50">
+                    <div class="p-6 text-gray-600 border-t border-gray-100">
+                        No. The $899/month fee covers the *management*, strategy, creative, and optimization of your ad campaigns. Your actual ad spend budget is paid directly to Pinterest, and we recommend a starting budget of at least $500/month for ads.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bg-brand-dark text-white py-24 px-6 text-center reveal">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8">Ready to Dominate the Feed?</h2>
+            <p class="text-xl text-gray-300 mb-12">Stop leaving organic traffic on the table. Let’s build your automated Pinterest sales funnel today.</p>
+            <button class="bg-brand-primary hover:bg-brand-accent text-white px-10 py-5 rounded-md font-bold text-xl transition-all shadow-lg hover:-translate-y-1">
+                Book Your Free Strategy Audit
+            </button>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-12 px-6 text-center md:text-left">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+            <div>
+                 <div class="text-2xl font-bold tracking-tight text-white mb-4">
+                    <span class="text-brand-primary">NOVESSA</span> DIGITAL
+                </div>
+                <p>Professional Pinterest marketing funnels for lifestyle brands ready to scale.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#pricing" class="hover:text-brand-primary transition">Packages</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">Case Studies</a></li>
+                    <li><a href="#" class="hover:text-brand-primary transition">About Us</a></li>
+                </ul>
+            </div>
+            <div>
+                 <h4 class="text-white font-bold mb-4">Contact</h4>
+                 <p>hello@novessadigital.com</p>
+            </div>
+        </div>
+        <div class="mt-12 pt-8 border-t border-gray-800 text-center text-sm">
+            © 2023 Novessa Digital. All rights reserved.
+        </div>
+    </footer>
+
+
+    <script>
+        // 1. SCROLL REVEAL ANIMATION
+        // Using Intersection Observer to trigger animations when elements enter viewport
+        document.addEventListener("DOMContentLoaded", function() {
+            const revealElements = document.querySelectorAll('.reveal');
+
+            const revealOptions = {
+                threshold: 0.15, // Trigger when 15% of element is visible
+                rootMargin: "0px 0px -50px 0px" // Slightly offset trigger point
+            };
+
+            const revealOnScroll = new IntersectionObserver(function(entries, revealOnScroll) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.classList.add('active');
+                        revealOnScroll.unobserve(entry.target); // Only animate once
+                    }
+                });
+            }, revealOptions);
+
+            revealElements.forEach(el => {
+                revealOnScroll.observe(el);
+            });
+
+
+            // 2. ACCORDION FUNCTIONALITY
+            const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+            accordionHeaders.forEach(header => {
+                header.addEventListener('click', () => {
+                    const content = header.nextElementSibling;
+                    const icon = header.querySelector('svg');
+
+                    // Close other open accordions (optional - remove if you want multiple open)
+                    accordionHeaders.forEach(otherHeader => {
+                        if (otherHeader !== header) {
+                            otherHeader.nextElementSibling.style.maxHeight = null;
+                            otherHeader.querySelector('svg').classList.remove('rotate-180');
+                        }
+                    });
+
+                    // Toggle current accordion
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                        icon.classList.remove('rotate-180');
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                        icon.classList.add('rotate-180');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
